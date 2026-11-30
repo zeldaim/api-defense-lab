@@ -39,7 +39,7 @@
 | 발견 | [shadow-api-lab](https://github.com/zeldaim/shadow-api-lab) | 명세 · 능동 스캔 · 트래픽 미러링(Zeek)을 합쳐 Shadow · Zombie API 판정 (OWASP API9) | 같은 생각을 이 레포는 `inventory` 모듈(mitmproxy)로 — [docs/inventory.md](docs/inventory.md) |
 | 표준화 · 자동화 | [api-security-supply-chain](https://github.com/zeldaim/api-security-supply-chain) | CycloneDX API-BOM · SBOM · VEX, 명세에서 Wazuh 룰 생성, Ansible 자동 대응, crAPI 에서 다시 검증, 이미지 서명 차단 시연 | 이 레포의 Shadow API 룰 생성기와 배경. 그쪽은 **설계 · 검증 기록**, 이쪽은 **돌아가는 연습장** |
 | 탐지 (ML) | [ml_detection](https://github.com/zeldaim/ml_detection) | 룰이 놓친 이상 행위(BOLA · 느린 공격)를 비지도 ML 로 — 실제 랩 로그 평가와 스스로 정정한 오탐 수치 | 이 레포의 BOLA 탐지 모델(IP × 5분 창 특징)의 출발점 |
-| OT 적용 | [reservoir-rtu-lab](https://github.com/zeldaim/reservoir-rtu-lab) | ESP32 원격감시 장치 + 관제 서버 + Modbus 보안 사이드카 + 정수장 센서 관계 탐지 (모두 시뮬레이션, 시험 340개) | 같은 접근(규칙과 ML 을 직접 비교 측정하고, 이긴 곳과 진 곳을 그대로 기록, 탐지에서 대응 플레이북까지)을 API 가 아니라 **OT(Modbus · 센서 값)** 에 적용한 곳. 이 레포의 BOLA 시연과 같은 종류의 취약 경로 → 수정도 거기 있다 |
+| OT 적용 | [reservoir-rtu-lab](https://github.com/zeldaim/reservoir-rtu-lab) | ESP32 원격감시 장치 + 관제 서버 + Modbus 보안 사이드카 + 정수장 센서 관계 탐지 (모두 시뮬레이션, 시험 349개) | 같은 접근(규칙과 ML 을 직접 비교 측정하고, 이긴 곳과 진 곳을 그대로 기록, 탐지에서 대응 플레이북까지)을 API 가 아니라 **OT(Modbus · 센서 값)** 에 적용한 곳. 이 레포의 BOLA 시연과 같은 종류의 취약 경로 → 수정도 거기 있다 |
 | 외부 기여 | [anchore/grype-db #1187](https://github.com/anchore/grype-db/pull/1187) | 취약점 DB 빌드에서 잘못된 provider 이름이 조용히 무시되던 버그 수정 (리뷰 대기) | 공급망 도구 쪽 기여 |
 
 **처음 보는 사람은:** ① 아래 [빠른 시작](#빠른-시작)으로 한 번 돌려 보고 → ② [채점](#채점) 표를 보고 → ③ [알려 둘 한계](#알려-둘-한계)를 읽는다. 내 룰 · 모델을 넣어 보려면 [내 모델로 채점받기](#내-모델로-채점받기-ml)와 그 위 두 절.
